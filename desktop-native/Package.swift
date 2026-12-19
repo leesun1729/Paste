@@ -8,11 +8,7 @@ let package = Package(
         .executableTarget(
             name: "Paste",
             path: "Sources/Paste",
-            resources: [
-                .copy("Resources/AppIcon.icns"),
-                .copy("Resources/AppIcon.png"),
-                .copy("Resources/StatusBarIcon.png"),
-            ]
+            exclude: ["Resources"]
         ),
     ]
 )

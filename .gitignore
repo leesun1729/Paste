@@ -43,6 +43,8 @@ desktop/src-tauri/target/
 desktop/src-tauri/gen/
 
 # Misc
+*.iconset/
+desktop-native/LegacySourcesBackup/
 *.pem
 *.key
 *.app
